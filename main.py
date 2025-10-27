@@ -17,8 +17,13 @@ def divide(a, b):
         raise ValueError("除数不能为0")
     return a / b
 
+def power(a, b):
+    """幂运算"""
+    return a ** b
+
 if __name__ == "__main__":
     print("欢迎使用简单计算器！")
-    print("支持的运算：+, -, *, /")
+    print("支持的运算：+, -, *, /, **")
     print("示例：2 + 3 =", add(2, 3))
+    print("示例：2 ** 3 =", power(2, 3))
 
